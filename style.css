@@ -1,0 +1,1174 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* Body */
+
+body{
+    background:#eef2f7
+    ;
+    color:#333;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#0d2c54;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+}
+
+/* Logo Section */
+
+.logo-section{
+    display:flex;
+    align-items:center;
+}
+
+.logo{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-right:12px;
+}
+
+.logo-section h1{
+    color:white;
+    font-size:28px;
+}
+
+/* Navigation Links */
+
+.nav-links{
+    list-style:none;
+    display:flex;
+}
+
+.nav-links li{
+    margin-left:20px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:17px;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#ffd700;
+}
+
+/* Hero Section */
+
+.hero{
+    background:
+    linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url("images/schoolbg.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    height:90vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    color:white;
+}
+
+/* Hero Text */
+
+.hero-text{
+    width:70%;
+}
+
+.hero-text h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:22px;
+    margin-bottom:30px;
+    line-height:1.6;
+}
+
+/* Button */
+
+.btn{
+    background:#ffd700;
+    color:black;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ffcc00;
+}
+
+/* About Section */
+
+.home-about{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.home-about h2{
+    color:#0d2c54;
+    font-size:38px;
+    margin-bottom:20px;
+}
+
+.home-about p{
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* Facilities */
+
+.facilities{
+    background:#eef2f7;
+    padding:80px 10%;
+    text-align:center;
+}
+
+.facilities h2{
+    font-size:40px;
+    color:#0d2c54;
+    margin-bottom:40px;
+}
+
+/* Facility Cards */
+
+.facility-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.facility-card{
+    background:white;
+    width:320px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.facility-card:hover{
+    transform:translateY(-10px);
+}
+
+/* Images */
+
+.facility-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+/* Card Text */
+
+.facility-card h3{
+    margin:20px 0 10px;
+    color:#0d2c54;
+    font-size:26px;
+}
+
+.facility-card p{
+    padding:0 20px 25px;
+    font-size:18px;
+}
+
+/* Footer */
+
+footer{
+    background:#0d2c54;
+    color:white;
+    text-align:center;
+    padding:25px;
+    font-size:18px;
+}
+
+/* About Hero */
+
+.about-hero{
+    background:#0d2c54;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.about-hero h2{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.about-hero p{
+    font-size:22px;
+}
+
+/* About Section */
+
+.about-section{
+    padding:80px 10%;
+}
+
+.about-container{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.about-image img{
+    width:500px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0, 2, 9, 0.26);
+}
+
+.about-text{
+    max-width:550px;
+}
+
+.about-text h2{
+    color:#0d2c54;
+    margin-bottom:20px;
+    font-size:38px;
+}
+
+.about-text p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+/* Mission & Vision */
+
+.mission-section{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:60px 10%;
+    flex-wrap:wrap;
+}
+
+.mission-card{
+    background:white;
+    width:400px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+.mission-card h2{
+    color:#0d2c54;
+    margin-bottom:15px;
+}
+
+.mission-card p{
+    font-size:18px;
+    line-height:1.7;
+}
+
+/* Teachers Hero */
+
+.teachers-hero{
+    background:#0d2c54;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.teachers-hero h2{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.teachers-hero p{
+    font-size:22px;
+}
+
+/* Teachers Section */
+
+.teachers-section{
+    padding:80px 10%;
+    background:#f5f7fa;
+}
+
+.teacher-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:35px;
+}
+
+/* Teacher Card */
+
+.teacher-card{
+    background:white;
+    width:300px;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+    text-align:center;
+}
+
+.teacher-card:hover{
+    transform:translateY(-10px);
+}
+
+/* Teacher Images */
+
+.teacher-card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+/* Text */
+
+.teacher-card h3{
+    color:#0d2c54;
+    margin-top:20px;
+    font-size:26px;
+}
+
+.teacher-card h4{
+    color:#666;
+    margin:10px 0;
+    font-size:18px;
+}
+
+.teacher-card p{
+    padding:0 20px 25px;
+    font-size:17px;
+    line-height:1.6;
+}
+
+/* Gallery Hero */
+
+.gallery-hero{
+    background:#0d2c54;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.gallery-hero h2{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.gallery-hero p{
+    font-size:22px;
+}
+
+/* Gallery Section */
+
+.gallery-section{
+    padding:80px 10%;
+    background:#f5f7fa;
+}
+
+.gallery-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+    gap:30px;
+}
+
+.gallery-item{
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.gallery-item:hover{
+    transform:scale(1.05);
+    box-shadow:0 8px 30px rgba(0,0,0,0.25);
+}
+
+.gallery-item img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.gallery-item h3{
+    background:white;
+    padding:20px;
+    color:#0d2c54;
+    font-size:22px;
+    text-align:center;
+}
+
+/* Admission Hero */
+
+.admission-hero{
+    background:#0d2c54;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.admission-hero h2{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.admission-hero p{
+    font-size:22px;
+}
+
+/* Admission Section */
+
+.admission-section{
+    padding:80px 10%;
+    max-width:900px;
+    margin:0 auto;
+}
+
+.admission-section h2{
+    color:#0d2c54;
+    margin-bottom:30px;
+    font-size:38px;
+}
+
+.admission-section h3{
+    color:#0d2c54;
+    margin:30px 0 15px;
+    font-size:24px;
+}
+
+.admission-section p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+.admission-section ul{
+    margin-left:25px;
+    font-size:18px;
+    line-height:2;
+}
+
+/* Forms */
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+    color:#0d2c54;
+    font-size:16px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+    padding:12px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+    font-family:Arial, sans-serif;
+    transition:0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    outline:none;
+    border-color:#0d2c54;
+    box-shadow:0 0 5px rgba(13, 44, 84, 0.3);
+}
+
+.form-group textarea{
+    resize:vertical;
+    min-height:120px;
+}
+
+.form-btn{
+    background:#ffd700;
+    color:black;
+    padding:15px 40px;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.form-btn:hover{
+    background:#ffcc00;
+}
+
+/* Fee Structure */
+
+.fee-hero{
+    background:#0d2c54;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.fee-hero h2{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.fee-hero p{
+    font-size:22px;
+}
+
+.fee-section{
+    padding:80px 10%;
+    max-width:1000px;
+    margin:0 auto;
+}
+
+.fee-section h2{
+    color:#0d2c54;
+    margin-bottom:30px;
+    font-size:38px;
+    text-align:center;
+}
+
+.fee-table{
+    width:100%;
+    border-collapse:collapse;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.fee-table th{
+    background:#0d2c54;
+    color:white;
+    padding:20px;
+    text-align:left;
+    font-size:18px;
+}
+
+.fee-table td{
+    padding:20px;
+    border-bottom:1px solid #ddd;
+    font-size:18px;
+}
+
+.fee-table tr:hover{
+    background:#f5f7fa;
+}
+
+.fee-table tr:last-child td{
+    border-bottom:none;
+}
+
+/* Contact Hero */
+
+.contact-hero{
+    background:#0d2c54;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.contact-hero h2{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.contact-hero p{
+    font-size:22px;
+}
+
+/* Contact Section */
+
+.contact-section{
+    padding:80px 10%;
+}
+
+.contact-container{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+    align-items:flex-start;
+}
+
+.contact-form{
+    flex:1;
+    min-width:300px;
+    max-width:500px;
+}
+
+.contact-form h2{
+    color:#0d2c54;
+    margin-bottom:30px;
+    font-size:32px;
+}
+
+.contact-info{
+    flex:1;
+    min-width:300px;
+    max-width:400px;
+}
+
+.contact-info h2{
+    color:#0d2c54;
+    margin-bottom:30px;
+    font-size:32px;
+}
+
+.contact-item{
+    margin-bottom:30px;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.contact-item strong{
+    color:#0d2c54;
+    display:block;
+    margin-bottom:8px;
+}
+
+/* Responsive - Tablet */
+
+@media(max-width:768px){
+    .logo-section h1{
+        font-size:22px;
+    }
+
+    .hero{
+        height:70vh;
+    }
+
+    .hero-text h2{
+        font-size:30px;
+    }
+
+    .hero-text p{
+        font-size:16px;
+    }
+
+    .facility-container{
+        gap:20px;
+    }
+
+    .facility-card{
+        width:100%;
+        max-width:300px;
+    }
+
+    .about-container{
+        gap:30px;
+    }
+
+    .about-image img{
+        width:100%;
+        max-width:400px;
+    }
+
+    .about-text{
+        max-width:100%;
+    }
+
+    .mission-section{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .mission-card{
+        width:100%;
+        max-width:450px;
+    }
+
+    .teacher-container{
+        gap:25px;
+    }
+
+    .teacher-card{
+        width:100%;
+        max-width:280px;
+    }
+
+    .gallery-container{
+        grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+        gap:20px;
+    }
+
+    .gallery-item img{
+        height:240px;
+    }
+
+    .contact-container{
+        gap:30px;
+        flex-direction:column;
+    }
+
+    .fee-table{
+        font-size:16px;
+    }
+
+    .fee-table th,
+    .fee-table td{
+        padding:15px;
+    }
+}
+
+/* Responsive - Mobile */
+
+@media(max-width:600px){
+    .navbar{
+        flex-direction:column;
+        padding:15px;
+    }
+
+    .logo-section{
+        margin-bottom:15px;
+    }
+
+    .logo{
+        width:50px;
+        height:50px;
+    }
+
+    .logo-section h1{
+        font-size:18px;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .nav-links li{
+        margin:8px 0;
+    }
+
+    .nav-links a{
+        font-size:14px;
+    }
+
+    .hero{
+        height:50vh;
+    }
+
+    .hero-text{
+        width:90%;
+    }
+
+    .hero-text h2{
+        font-size:24px;
+    }
+
+    .hero-text p{
+        font-size:14px;
+    }
+
+    .btn{
+        padding:12px 25px;
+        font-size:16px;
+    }
+
+    .home-about h2,
+    .about-hero h2,
+    .teachers-hero h2,
+    .gallery-hero h2,
+    .admission-hero h2,
+    .fee-hero h2,
+    .contact-hero h2{
+        font-size:28px;
+    }
+
+    .facility-card h3,
+    .teacher-card h3{
+        font-size:20px;
+    }
+
+    .facility-card p,
+    .teacher-card p{
+        font-size:15px;
+    }
+
+    .about-text h2{
+        font-size:28px;
+    }
+
+    .about-text p{
+        font-size:16px;
+    }
+
+    .mission-card h2{
+        font-size:20px;
+    }
+
+    .mission-card p{
+        font-size:15px;
+    }
+
+    .admission-section h2,
+    .fee-section h2,
+    .contact-form h2,
+    .contact-info h2{
+        font-size:26px;
+    }
+
+    .admission-section h3{
+        font-size:20px;
+    }
+
+    .admission-section p,
+    .admission-section ul,
+    .contact-item{
+        font-size:16px;
+    }
+
+    .form-group label{
+        font-size:14px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea,
+    .form-btn{
+        font-size:14px;
+    }
+
+    .fee-table th,
+    .fee-table td{
+        padding:10px;
+        font-size:14px;
+    }
+
+    footer{
+        font-size:14px;
+        padding:20px;
+    }
+}
+
+.established{
+    color:#ffd700;
+    font-size:14px;
+    margin:5px 0 0 0;
+}
+
+.hero-text p{
+    font-size:22px;
+    margin-bottom:30px;
+    line-height:1.6;
+}
+
+/* Button */
+
+.btn{
+    background:#ffd700;
+    color:black;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ffcc00;
+}
+
+/* About Section */
+
+.home-about{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.home-about h2{
+    color:#0d2c54;
+    font-size:38px;
+    margin-bottom:20px;
+}
+
+.home-about p{
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* Facilities */
+
+.facilities{
+    background:#eef2f7;
+    padding:80px 10%;
+    text-align:center;
+}
+
+.facilities h2{
+    font-size:40px;
+    color:#0d2c54;
+    margin-bottom:40px;
+}
+
+/* Facility Cards */
+
+.facility-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.facility-card{
+    background:white;
+    width:320px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+
+    transition:0.3s;
+}
+
+.facility-card:hover{
+    transform:translateY(-10px);
+}
+
+/* Images */
+
+.facility-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+/* Card Text */
+
+.facility-card h3{
+    margin:20px 0 10px;
+    color:#0d2c54;
+    font-size:26px;
+}
+
+.facility-card p{
+    padding:0 20px 25px;
+    font-size:18px;
+}
+
+/* Footer */
+
+footer{
+    background:#0d2c54;
+    color:white;
+    text-align:center;
+    padding:25px;
+    font-size:18px;
+}
+
+/* Responsive Design */
+
+@media(max-width:900px){
+
+    .navbar{
+        flex-direction:column;
+        padding:20px;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        text-align:center;
+        margin-top:20px;
+    }
+
+    .nav-links li{
+        margin:10px 0;
+    }
+
+    .hero-text h2{
+        font-size:35px;
+    }
+
+    .hero-text p{
+        font-size:18px;
+    }
+}
+/* About Hero */
+
+.about-hero{
+    background:#0d2c54;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.about-hero h2{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.about-hero p{
+    font-size:22px;
+}
+
+/* About Section */
+
+.about-section{
+    padding:80px 10%;
+}
+
+.about-container{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.about-image img{
+    width:500px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0, 2, 9, 0.26);
+}
+
+.about-text{
+    max-width:550px;
+}
+
+.about-text h2{
+    color:#0d2c54;
+    margin-bottom:20px;
+    font-size:38px;
+}
+
+.about-text p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+/* Mission & Vision */
+
+.mission-section{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:60px 10%;
+    flex-wrap:wrap;
+}
+
+.mission-card{
+    background:white;
+    width:400px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+.mission-card h2{
+    color:#0d2c54;
+    margin-bottom:15px;
+}
+
+.mission-card p{
+    font-size:18px;
+    line-height:1.7;
+}
+/* Teachers Hero */
+
+.teachers-hero{
+    background:#0d2c54;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.teachers-hero h2{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.teachers-hero p{
+    font-size:22px;
+}
+
+/* Teachers Section */
+
+.teachers-section{
+    padding:80px 10%;
+    background:#f5f7fa;
+}
+
+.teacher-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:35px;
+}
+
+/* Teacher Card */
+
+.teacher-card{
+    background:white;
+    width:300px;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+    text-align:center;
+}
+
+.teacher-card:hover{
+    transform:translateY(-10px);
+}
+
+/* Teacher Images */
+
+.teacher-card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+/* Text */
+
+.teacher-card h3{
+    color:#0d2c54;
+    margin-top:20px;
+    font-size:26px;
+}
+
+.teacher-card h4{
+    color:#666;
+    margin:10px 0;
+    font-size:18px;
+}
+
+.teacher-card p{
+    padding:0 20px 25px;
+    font-size:17px;
+    line-height:1.6;
+}
